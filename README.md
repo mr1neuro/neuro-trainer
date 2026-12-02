@@ -131,10 +131,17 @@ from sessions group by game;
 5. Лурия А. Р. Основы нейропсихологии. М.: Изд-во Моск. ун-та, 1973.
 6. Хомская Е. Д. Нейропсихология. 4-е изд. СПб.: Питер, 2005.
 7. Холодная М. А. Психология интеллекта: парадоксы исследования. 2-е изд. СПб.: Питер, 2002.
-8. Stroop J. R. Studies of interference in serial verbal reactions // Journal of Experimental Psychology. 1935. Vol. 18, № 6. P. 643–662.
-9. Melby-Lervåg M., Hulme C. Is working memory training effective? A meta-analytic review // Developmental Psychology. 2013. Vol. 49, № 2. P. 270–291.
-10. Jaeggi et al. (2008) в PNAS (т. 105, № 19, с. 6829–6833)
-
-## Лицензия
-
-MIT, некоммерческий студенческий проект.
+8. Ashcraft M. H. Cognitive arithmetic: A review of data and theory // Cognition. 1992. Vol. 44, № 1–2. P. 75–106.
+9. Baddeley A. D., Hitch G. Working memory // The Psychology of Learning and Motivation / ed. G. H. Bower. New York: Academic Press, 1974. Vol. 8. P. 47–89.
+10. Diamond A. Executive functions // Annual Review of Psychology. 2013. Vol. 64. P. 135–168.
+11. Jaeggi S. M., Buschkuehl M., Jonides J., Perrig W. J. Improving fluid intelligence with training on working memory // PNAS. 2008. Vol. 105, № 19. P. 6829–6833.
+12. Kessels R. P. C., van Zandvoort M. J. E., Postma A., Kappelle L. J., de Haan E. H. F. The Corsi Block-Tapping Task: Standardization and normative data // Applied Neuropsychology. 2000. Vol. 7, № 4. P. 252–258.
+13. Kirchner W. K. Age differences in short-term retention of rapidly changing information // Journal of Experimental Psychology. 1958. Vol. 55, № 4. P. 352–358.
+14. MacLeod C. M. Half a century of research on the Stroop effect: An integrative review // Psychological Bulletin. 1991. Vol. 109, № 2. P. 163–203.
+15. Melby-Lervåg M., Hulme C. Is working memory training effective? A meta-analytic review // Developmental Psychology. 2013. Vol. 49, № 2. P. 270–291.
+16. Milner B. Interhemispheric differences in the localization of psychological processes in man // British Medical Bulletin. 1971. Vol. 27, № 3. P. 272–277.
+17. Owen A. M., McMillan K. M., Laird A. R., Bullmore E. N-back working memory paradigm: A meta-analysis of normative functional neuroimaging studies // Human Brain Mapping. 2005. Vol. 25, № 1. P. 46–59.
+18. Sala G., Gobet F. Cognitive training does not enhance general cognition // Trends in Cognitive Sciences. 2019. Vol. 23, № 1. P. 9–20.
+19. Salthouse T. A. The processing-speed theory of adult age differences in cognition // Psychological Review. 1996. Vol. 103, № 3. P. 403–428.
+20. Soveri A., Antfolk J., Karlsson L., Salo B., Laine M. Working memory training revisited: A multi-level meta-analysis of n-back training studies // Psychonomic Bulletin & Review. 2017. Vol. 24, № 4. P. 1077–1096.
+21. Stroop J. R. Studies of interference in serial verbal reactions // Journal of Experimental Psychology. 1935. Vol. 18, № 6. P. 643–662.
